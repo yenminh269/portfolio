@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @yenminh269
-- 👀 My hobby is reading, jogging and listening to music
+- 👀 My hobby is reading, going to the gym, jogging and listening to music
 - 📫 How to reach me: hhyenminh2001@gmail.com
 - 😄 Pronouns: she/her
 
